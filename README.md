@@ -1,10 +1,6 @@
  <div align="center">
 
-  <img src="assets/banner.png.png" width="100%" alt="Banner Lucas Dev">
-
-  <br><br>
-
-  <img src="assets/foto-lucas.jpg" width="150" height="150" alt="Foto de Lucas">
+  
 
   <h1>Lucas Mendonça</h1>
 
