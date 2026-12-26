@@ -1,69 +1,72 @@
-# 👋 Olá! Eu sou Lucas Mendonça
+```html
+<div align="center">
 
-### 💻 Desenvolvedor Front-end em formação | Futuro Full Stack Developer
+  <img src="assets/banner.png" width="100%" alt="Banner Lucas Dev">
 
-Estudando programação, desenvolvendo projetos e construindo minha jornada na tecnologia.
+  <br><br>
+
+  <img src="assets/foto-lucas.jpg"
+       width="150"
+       height="150"
+       style="border-radius: 50%; object-fit: cover;"
+       alt="Foto de Lucas">
+
+  <h1>Lucas Mendonça</h1>
+
+  <h3>Desenvolvedor Full Stack em formação</h3>
+
+  <p>
+    Aprendendo, desenvolvendo projetos e evoluindo
+    constantemente na área de tecnologia.
+  </p>
+
+  <a href="https://www.linkedin.com/in/lucas-mendon%C3%A7a-88178b3a8/">
+    LinkedIn
+  </a>
+  •
+  <a href="mailto:Lucasmms.dev@gmail.com">
+    E-mail
+  </a>
+  •
+  <a href="https://github.com/Lucasmms-dev">
+    GitHub
+  </a>
+
+</div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-- 🌱 Atualmente estudando JavaScript.
-- 💡 Interesse em desenvolvimento Front-end e Back-end.
-- 🚀 Objetivo: me tornar um desenvolvedor Full Stack.
-- 📚 Sempre buscando aprender e evoluir na programação.
-- 🇧🇷 Brasil.
+- Estudando desenvolvimento web.
+- Atualmente aprofundando meus conhecimentos em JavaScript.
+- Evoluindo em HTML, CSS e desenvolvimento Front-end.
+- Tenho interesse em desenvolvimento Back-end e Full Stack.
+- Buscando oportunidades para aprender e crescer profissionalmente.
 
----
+## Tecnologias
 
-## 🛠️ Tecnologias e ferramentas
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=39D353)
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode">
 
----
+</div>
 
-## 📚 Atualmente aprendendo
-
-- JavaScript
-- Lógica de programação
-- Manipulação do DOM
-- React (próxima etapa)
-- Desenvolvimento Full Stack
-
----
-
-## 🚀 Meus projetos
+## Projetos
 
 | Projeto | Descrição |
 |---|---|
-| [Calculadora de Média](https://github.com/Lucasmms-dev/calculadora-media-escolar) | Calculadora de média escolar |
-| [Receitas M.M](https://github.com/Lucasmms-dev/projeto-receita-de-bolo) | Site de receitas |
-| [Projeto Login](https://github.com/Lucasmms-dev/projeto-login) | Interface de login |
-| [Portfólio](https://github.com/Lucasmms-dev/projeto-portfolio-pessoal) | Portfólio pessoal |
-| [Cordel Moderno](https://github.com/Lucasmms-dev/Projeto-Cordel-Moderno) | Projeto de poesia com HTML e CSS |
-
----
-
-## 📊 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lucasmms-dev&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=FFFFFF)
-
----
-
-## 🤝 Contato
-
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/Lucasmms-dev)
+| [Calculadora de média escolar](https://github.com/Lucasmms-dev/calculadora-media-escolar) | Cálculo de médias |
+| [Receitas M.M](https://github.com/Lucasmms-dev/projeto-receita-de-bolo) | Página de receitas |
+| [Projeto Login](https://github.com/Lucasmms-dev/projeto-login) | Tela de login |
+| [Portfólio pessoal](https://github.com/Lucasmms-dev/projeto-portfolio-pessoal) | Apresentação pessoal |
+| [Cordel Moderno](https://github.com/Lucasmms-dev/Projeto-Cordel-Moderno) | Projeto com HTML e CSS |
 
 ---
 
 <div align="center">
 
-### 💚 Obrigado pela visita!
-
-*Transformando aprendizado em projetos, um código de cada vez.*
+  **Obrigado por visitar meu perfil!**
 
 </div>
+```
