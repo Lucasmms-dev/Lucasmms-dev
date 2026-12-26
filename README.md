@@ -60,7 +60,7 @@ Sou estudante de desenvolvimento web e estou construindo minha trajetória na á
 
   **Vamos conversar?**
 
-  <a href="mailto:Lucasmms.dev@gmail.com">
+  <a href="mailto:lucasmms.dev@gmail.com">
     <img src="https://img.shields.io/badge/Enviar%20um%20e--mail-00C853?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 
