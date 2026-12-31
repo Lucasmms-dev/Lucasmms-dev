@@ -13,7 +13,7 @@
   <a href="https://github.com/Lucasmms-dev">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
   </a>
-  <a href="https://www.linkedin.com/in/lucas-mendon%C3%A7a-88178b3a8/">
+  <a href="https://www.linkedin.com/in/lucas-mendon%C3%A7a-machado-de-souza-88178b3a8/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:Lucasmms.dev@gmail.com">
